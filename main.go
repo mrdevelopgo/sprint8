@@ -78,7 +78,7 @@ func (s ParcelService) NextStatus(number int) error {
 	case ParcelStatusRegistered:
 		nextStatus = ParcelStatusSent
 	case ParcelStatusSent:
-		nextStatus = PararcelStatusDelivered
+		nextStatus = ParcelStatusDelivered
 	case ParcelStatusDelivered:
 		return nil
 	}
